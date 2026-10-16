@@ -141,11 +141,11 @@ footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--rule);
       </svg>
       <div>
         <h1>Dengue genomic surveillance coverage</h1>
-        <p class="sub">Open dengue sequences per country and year, against a minimum of 59 sequences a year for each circulating serotype, enough to find, with 95% confidence, a lineage that makes up 5% of it.</p>
+        <p class="sub">Open dengue sequences per country and year, against a minimum of 93 sequences a year for each circulating serotype, enough to find, with 95% confidence, a lineage that makes up 5% of it.</p>
         <p class="paper">Methods, the derivation of the target and the full data are in <span class="ref">Bermann T, et al. Open genomic surveillance of dengue virus against reported and modeled burden, worldwide, 2001–2026. In preparation.</span></p>
       </div>
     </div>
-    <details class="why"><summary>Why 59?</summary><p>59 open sequences give a 95% chance of including a lineage that makes up 5% of one serotype in a season (1 − 0.95<sup>59</sup> ≥ 0.95). It is a floor, not a goal. Each circulating serotype needs its own 59. Where no serotype reached 59 the country falls short whatever circulated, and it is colored by its most-sequenced serotype. Where one did, the floor is met only if every other circulating serotype also has 59, and which serotypes circulated is known from case typing only for Brazil (SINAN, by region); elsewhere the cell stays light green. Brazil is shown by region and other countries as a whole, so the comparison is not like for like. Open sequences are public dengue virus sequences of at least 505 bp in Pathoplexus (about 5% of the genome), the coverage recommended for lineage assignment.</p></details>
+    <details class="why"><summary>Why 93?</summary><p>Fifty-nine open sequences give a 95% chance of including a lineage that makes up 5% of one serotype in a season, if sequences are drawn at random. Real sampling is clustered: one investigated outbreak, in one place, in one month, delivers many sequences of the same lineage. Measured by resampling 18,461 open genomes, that clustering costs a factor of 1.57 at the median, which puts the floor at 93; the quartiles put it between 71 and 176, so 93 is the middle of a range rather than a precise number. Each circulating serotype needs its own 93. Where no serotype reached 93 the country falls short whatever circulated, and the color shows its best-sequenced serotype, so the map is reading the country at its strongest. Where one did, the floor is met only if every other circulating serotype also has 93, and which serotypes circulated is known from case typing only for Brazil (SINAN, by region); elsewhere the cell stays light green. Brazil is shown by region and other countries as a whole, so the comparison is not like for like. Meeting the floor catches a lineage that is already at 5%. Catching one on the way up takes about 270 over the season. Open sequences are public dengue virus sequences of at least 505 bp in Pathoplexus (about 5% of the genome), the coverage recommended for lineage assignment.</p></details>
   </header>
   <div class="bar">
     <div class="year">
@@ -161,7 +161,7 @@ footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--rule);
   <div class="tiles">
     <div class="tile"><div class="v" id="tSeq"></div><div class="l">open sequences</div></div>
     <div class="tile"><div class="v" id="tCases"></div><div class="l">reported cases</div></div>
-    <div class="tile"><div class="v" id="tMet"></div><div class="l">countries with 59+ in at least one serotype</div></div>
+    <div class="tile"><div class="v" id="tMet"></div><div class="l">countries with 93+ in at least one serotype</div></div>
   </div>
   <p class="note" id="note"></p>
   <svg class="map" id="map" role="img" aria-label="World map of open dengue sequences"></svg>
@@ -218,7 +218,7 @@ const BINS_SEQ = [
   { k: "zero", label: "0", test: (v) => v === 0 },
   { k: "s1", label: "1–9", test: (v) => v < 10 },
   { k: "s2", label: "10–29", test: (v) => v < 30 },
-  { k: "s3", label: "30–58", test: () => true },
+  { k: "s3", label: "30–92", test: () => true },
 ];
 const BINS_RATE = [
   { k: "zero", label: "0", test: (v) => v === 0 },
@@ -234,8 +234,8 @@ const binColor = (bins, v) => color(bins.find((b) => b.test(v)).k);
 const seqColor = (v) => v >= D.target ? color("ok") : binColor(BINS_SEQ, v);
 
 // Three states, and circulation never comes from the sequences themselves:
-// no serotype at 59 → short whatever circulated, shown by the most-sequenced serotype;
-// a serotype at 59 and no case typing → light green, the other serotypes cannot be judged;
+// no serotype at the floor → short whatever circulated, shown by the most-sequenced serotype;
+// a serotype at the floor and no case typing → light green, the other serotypes cannot be judged;
 // case typing (SINAN, Brazil) → each circulating serotype is a stratum, shown by the weakest one.
 function assess(seqs, circ) {
   const top = seqs.length ? Math.max(...seqs) : 0;
@@ -314,7 +314,7 @@ function drawLegend() {
   const sw = (k, label) => `<span><i style="background:${color(k)}"></i>${label}</span>`;
   $("leg").innerHTML = state.mode === "seq"
     ? `<span>Sequences in a serotype:</span>` + BINS_SEQ.map((b) => sw(b.k, b.label)).join("")
-      + sw("amb", "59+ in at least one serotype") + sw("ok", "59+ in every circulating serotype")
+      + sw("amb", "93+ in at least one serotype") + sw("ok", "93+ in every circulating serotype")
       + sw("land-none", "no dengue data")
     : `<span>Sequences per 10,000 reported cases:</span>` + BINS_RATE.map((b) => sw(b.k, b.label)).join("") + sw("land-none", `fewer than ${fmt(MIN_CASES)} reported cases`);
 }
@@ -414,7 +414,7 @@ function drawCard() {
         const ra = regionAssess(name, bi), typed = sinanYear(bi);
         grid += `<span class="nm">${name}</span>` + [0, 1, 2, 3].map((k) => {
           const v = r.s[k][bi], on = typed ? D.brazil.circ[name][k][bi] : v > 0;
-          return on ? `<span class="cell" style="background:${seqColor(v)};color:${v >= 30 && v < 59 ? "#fff" : "var(--ink)"}">${fmt(v)}</span>`
+          return on ? `<span class="cell" style="background:${seqColor(v)};color:${v >= 30 && v < 93 ? "#fff" : "var(--ink)"}">${fmt(v)}</span>`
             : `<span class="cell off">${v > 0 ? fmt(v) : "–"}</span>`;
         }).join("") + `<span class="n">${short(r.c[bi] || 0)}</span>`;
         if (ra.typed) { total += ra.strata.length; met += ra.ok; }

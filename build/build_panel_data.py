@@ -12,11 +12,16 @@ import json
 import pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-SOURCE = HERE.parent / "painel" / "dados"
-TABLES = HERE.parent / "tabelas"
+# The repo now lives inside the analysis tree (Paper_GAPS/), so both sit one level further up.
+ANALYSIS = HERE.parent.parent
+SOURCE = ANALYSIS / "painel" / "dados"
+TABLES = ANALYSIS / "tabelas"
 SEROTYPES = ["DENV-1", "DENV-2", "DENV-3", "DENV-4"]
 REGION_EN = {"Norte": "North", "Nordeste": "Northeast", "Centro-Oeste": "Central-West", "Sudeste": "Southeast", "Sul": "South"}
 FIRST_YEAR = 2001  # SINAN by macroregion starts in 2001; the whole page starts with it
+# The floor the map is colored by. 59 is the simple random sampling value; 93 applies the median
+# design effect of 1.57 measured by resampling (manuscript v5, Appendix Table A7).
+TARGET = 93
 
 d = json.loads((SOURCE / "painel.json").read_text())
 k0 = d["anos"].index(FIRST_YEAR)
@@ -74,13 +79,13 @@ meta = d["meta"]
 out = {
     "years": d["anos"][k0:],
     "serotypes": SEROTYPES,
-    "target": meta["meta_d"],
+    "target": TARGET,
     "dataVersion": meta["dataVersion"],
     "cutoff": next(f["corte"] for f in meta["fontes"] if f["automatica"]),
     "countries": countries,
     "brazil": brazil,
 }
-(HERE / "data" / "panel.json").write_text(json.dumps(out, separators=(",", ":")))
+(HERE.parent / "data" / "panel.json").write_text(json.dumps(out, separators=(",", ":")))
 geo_min = {"viewBox": geo["viewBox"], "paths": geo["caminhos"], "points": geo["pontos"], "names": geo["nome_natural_earth"]}
-(HERE / "data" / "geo.json").write_text(json.dumps(geo_min, separators=(",", ":")))
+(HERE.parent / "data" / "geo.json").write_text(json.dumps(geo_min, separators=(",", ":")))
 print("ok", len(countries), "countries")

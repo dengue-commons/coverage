@@ -27,5 +27,5 @@ for f in fc["features"]:
         if len(pts) >= 4 and geo.area(pts) > 0.3:
             paths.append(geo.anel_para_d(pts))
     out[name] = paths
-(HERE / "data" / "brazil_regions.json").write_text(json.dumps(out, separators=(",", ":")))
+(HERE.parent / "data" / "brazil_regions.json").write_text(json.dumps(out, separators=(",", ":")))
 print({k: len(v) for k, v in out.items()})
