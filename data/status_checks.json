@@ -27,7 +27,7 @@
   {
    "check": "archive size",
    "pass": true,
-   "detail": "45319 -> 46453 (1.025x)"
+   "detail": "46453 -> 46453 (1.000x)"
   },
   {
    "check": "no country loses sequences",
@@ -47,7 +47,7 @@
   {
    "check": "unresolved Brazilian divisions",
    "pass": true,
-   "detail": "1035 of 5685 (18.2%), published 18.9%"
+   "detail": "1035 of 5685 (18.2%), published 18.2%"
   }
  ]
 }
