@@ -1,0 +1,53 @@
+{
+ "pass": true,
+ "cutoff": "2026-12-04",
+ "dataVersion": "1796204001",
+ "sequences": 46453,
+ "checks": [
+  {
+   "check": "schema: top-level keys",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "schema: series lengths",
+   "pass": true,
+   "detail": "26 years"
+  },
+  {
+   "check": "schema: target is 93",
+   "pass": true,
+   "detail": "93"
+  },
+  {
+   "check": "year axis unchanged",
+   "pass": true,
+   "detail": "2001-2026 -> 2001-2026"
+  },
+  {
+   "check": "archive size",
+   "pass": true,
+   "detail": "45319 -> 46453 (1.025x)"
+  },
+  {
+   "check": "no country loses sequences",
+   "pass": true,
+   "detail": "0 countries, 0 sequences: "
+  },
+  {
+   "check": "country grid holds",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Brazil adds up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "unresolved Brazilian divisions",
+   "pass": true,
+   "detail": "1035 of 5685 (18.2%), published 18.9%"
+  }
+ ]
+}

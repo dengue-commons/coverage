@@ -498,13 +498,16 @@ function downloadCSV() {
 }
 
 Promise.all(["data/panel.json", "data/geo.json", "data/brazil_regions.json"].map((u) => fetch(u).then((r) => r.json()))
-  .concat(fetch("data/who_cases.json").then((r) => r.ok ? r.json() : null).catch(() => null)))
-  .then(([d, g, br, who]) => {
+  .concat(["data/who_cases.json", "data/status.json"].map((u) => fetch(u).then((r) => r.ok ? r.json() : null).catch(() => null))))
+  .then(([d, g, br, who, status]) => {
     D = d; G = g; BR = br; WHO = who; YEARS = d.years;
     dengue = new Set(Object.entries(d.countries).filter(([, p]) => p.c && p.c.some((v) => v > 0)).map(([k]) => k));
     // tile: same set in numerator and denominator, countries with a case series or any open sequence
     universe = new Set(Object.entries(d.countries).filter(([k, p]) => dengue.has(k) || p.g.some((v) => v > 0)).map(([k]) => k));
-    $("sourceLine").textContent = `Sequences: Pathoplexus open data, version ${d.dataVersion}, ${d.cutoff}. Cases: OpenDengue V1.3 (to 2024)${who ? ", WHO (2025–2026, accessed " + who.accessed + ")" : ""}, SINAN for Brazil. Draft.`;
+    // The sequence layer is refetched every Monday; the denominators are not. When a refresh
+    // fails the page keeps the last data that passed the checks and says so here.
+    const stale = status && status.status !== "ok" ? ` Last refresh failed on ${status.last_attempt.slice(0, 10)}.` : "";
+    $("sourceLine").textContent = `Sequences: Pathoplexus open data, version ${d.dataVersion}, ${d.cutoff}, refreshed weekly.${stale} Cases: OpenDengue V1.3 (to 2024)${who ? ", WHO (2025–2026, accessed " + who.accessed + ")" : ""}, SINAN for Brazil. Draft.`;
     if (who) $("credit").textContent = who.attribution;
     bind(); render();
   })

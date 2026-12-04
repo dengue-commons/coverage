@@ -1,0 +1,154 @@
+# Pathoplexus geoLocCountry -> ISO3, for the panel's country grid.
+# Built on 2026-12-04 from the names the LAPIS API returned, mapped with the
+# same table the analysis uses (Paper_GAPS/analise/comum.py).
+# A dash in the ISO3 column means the value is deliberately dropped: it names no country.
+# A name the API returns and this file does not list stops the weekly run.
+# name	iso3	note
+American Samoa	ASM	
+Angola	AGO	
+Anguilla	AIA	
+Antigua and Barbuda	ATG	
+Argentina	ARG	
+Aruba	ABW	
+Australia	AUS	
+Bahamas	BHS	
+Bangladesh	BGD	
+Barbados	BRB	
+Belize	BLZ	
+Benin	BEN	
+Bhutan	BTN	
+Bolivia	BOL	
+Borneo	-	island shared by three countries, no country recorded
+Brazil	BRA	
+British Virgin Islands	VGB	
+Brunei	BRN	
+Burkina Faso	BFA	
+Cambodia	KHM	
+Cameroon	CMR	
+Cape Verde	CPV	
+Central African Republic	CAF	
+Chile	CHL	
+China	CHN	
+Colombia	COL	
+Comoros	COM	
+Cook Islands	COK	
+Costa Rica	CRI	
+Cote d'Ivoire	CIV	
+Cuba	CUB	
+Democratic Republic of the Congo	COD	
+Djibouti	DJI	
+Dominica	DMA	
+Dominican Republic	DOM	
+East Timor	TLS	
+Ecuador	ECU	
+Egypt	EGY	
+El Salvador	SLV	
+Equatorial Guinea	GNQ	
+Eritrea	ERI	
+Ethiopia	ETH	
+Fiji	FJI	
+Finland	FIN	
+France	FRA	
+French Guiana	GUF	
+French Polynesia	PYF	
+Gabon	GAB	
+Gambia	GMB	
+Germany	DEU	
+Ghana	GHA	
+Grenada	GRD	
+Guadeloupe	GLP	
+Guam	GUM	
+Guatemala	GTM	
+Guinea	GIN	
+Guyana	GUY	
+Haiti	HTI	
+Honduras	HND	
+Hungary	HUN	
+India	IND	
+Indonesia	IDN	
+Ireland	IRL	
+Israel	ISR	
+Italy	ITA	
+Jamaica	JAM	
+Japan	JPN	
+Kenya	KEN	
+Kiribati	KIR	
+Laos	LAO	
+Madagascar	MDG	
+Malaysia	MYS	
+Maldives	MDV	
+Mali	MLI	
+Marshall Islands	MHL	
+Martinique	MTQ	
+Mauritania	MRT	
+Mayotte	MYT	
+Mexico	MEX	
+Micronesia	FSM	
+Montserrat	MSR	
+Morocco	MAR	
+Mozambique	MOZ	
+Myanmar	MMR	
+Nauru	NRU	
+Nepal	NPL	
+Netherlands Antilles	ANT	
+New Caledonia	NCL	
+New Delhi	-	city, no country recorded
+Nicaragua	NIC	
+Niger	NER	
+Nigeria	NGA	
+Niue	NIU	
+Oman	OMN	
+Pacific Ocean	-	not a country
+Pakistan	PAK	
+Palau	PLW	
+Panama	PAN	
+Papua New Guinea	PNG	
+Paraguay	PRY	
+Peru	PER	
+Philippines	PHL	
+Portugal	PRT	
+Puerto Rico	PRI	
+Republic of the Congo	COG	
+Reunion	REU	
+Russia	RUS	
+Saint Barthelemy	BLM	
+Saint Kitts and Nevis	KNA	
+Saint Lucia	LCA	
+Saint Martin	MAF	
+Saint Vincent and the Grenadines	VCT	
+Samoa	WSM	
+Sao Tome and Principe	STP	
+Saudi Arabia	SAU	
+Senegal	SEN	
+Seychelles	SYC	
+Singapore	SGP	
+Solomon Islands	SLB	
+Somalia	SOM	
+South Africa	ZAF	
+South Korea	KOR	
+Spain	ESP	
+Sri Lanka	LKA	
+Sudan	SDN	
+Suriname	SUR	
+Sweden	SWE	
+Switzerland	CHE	
+Taiwan	TWN	
+Tanzania	TZA	
+Thailand	THA	
+Timor-Leste	TLS	
+Togo	TGO	
+Tonga	TON	
+Trinidad and Tobago	TTO	
+Tuvalu	TUV	
+USA	USA	
+Uganda	UGA	
+United Arab Emirates	ARE	
+Uruguay	URY	
+Vanuatu	VUT	
+Venezuela	VEN	
+Viet Nam	VNM	
+Virgin Islands	VIR	
+Wallis and Futuna	WLF	
+Yemen	YEM	
+missing	-	no country recorded
+not collected	-	no country recorded

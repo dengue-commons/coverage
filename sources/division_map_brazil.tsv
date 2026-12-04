@@ -1,0 +1,175 @@
+# Brazilian state + known municipality → macro-region mapping
+# Used by flexpipe via regions.division_map in SA builds
+# Extends the default brazil_state_to_region.tsv with municipality-level entries
+# so that sequences with city names in the division field get a valid macro-region.
+state	region
+# ── Standard states ──────────────────────────────────────────────────────────
+Amazonas	Norte
+Pará	Norte
+Roraima	Norte
+Amapá	Norte
+Acre	Norte
+Rondônia	Norte
+Tocantins	Norte
+Maranhão	Nordeste
+Piauí	Nordeste
+Ceará	Nordeste
+Rio Grande do Norte	Nordeste
+Paraíba	Nordeste
+Pernambuco	Nordeste
+Alagoas	Nordeste
+Sergipe	Nordeste
+Bahia	Nordeste
+Mato Grosso	Centro-Oeste
+Mato Grosso do Sul	Centro-Oeste
+Goiás	Centro-Oeste
+Distrito Federal	Centro-Oeste
+São Paulo	Sudeste
+Rio de Janeiro	Sudeste
+Minas Gerais	Sudeste
+Espírito Santo	Sudeste
+Paraná	Sul
+Santa Catarina	Sul
+Rio Grande do Sul	Sul
+# ── Tocantins variants (Pathoplexus uses "Tocantins state (city)" format) ────
+Tocantins state (Darcinopolis)	Norte
+Tocantins state (Araguaina)	Norte
+Tocantins state (Palmas)	Norte
+Tocantins state (Tocantinopolis)	Norte
+Tocantins state (Nazare)	Norte
+Tocantins state (Duere)	Norte
+Tocantins state (Porto Nacional)	Norte
+Tocantins state (Rio dos Bios)	Norte
+Tocantins state(Wanderlandia)	Norte
+Tocantins state(Palmas)	Norte
+Tocantins state(Porto Nacional)	Norte
+Tocantins state(Aguiarnopolis)	Norte
+Tocantins state(Rio dos Bois)	Norte
+Tocantins state(Colinas do Tocantins)	Norte
+Tocantins state(Tocantinopolis)	Norte
+Tocantins state(Sao Bento do Tocantins)	Norte
+Tocantins state(Itapora do Tocantins)	Norte
+Tocantins state(Tocantinia)	Norte
+Tocantins state(Dianopolis)	Norte
+Tocantins (Palmas)	Norte
+# ── Minas Gerais municipalities (Sudeste) ────────────────────────────────────
+Belo Horizonte	Sudeste
+Juiz de Fora	Sudeste
+Conselheiro Lafaiete	Sudeste
+Montes Claros	Sudeste
+Janauba	Sudeste
+Coracao de Jesus	Sudeste
+Brasilia de Minas	Sudeste
+Varzelandia	Sudeste
+Sao Francisco	Sudeste
+# ── São Paulo municipalities (Sudeste) ───────────────────────────────────────
+Ribeirao Preto	Sudeste
+# ── Rio de Janeiro municipalities (Sudeste) ──────────────────────────────────
+# (already covered via state name)
+# ── Goiás / Distrito Federal municipalities (Centro-Oeste) ───────────────────
+Goiania	Centro-Oeste
+Aparecida de Goiania	Centro-Oeste
+Rio Verde	Centro-Oeste
+Caldas Novas	Centro-Oeste
+Novo Gama	Centro-Oeste
+Valparaiso	Centro-Oeste
+Brasilia	Centro-Oeste
+# ── Pernambuco municipalities (Nordeste) ─────────────────────────────────────
+Recife	Nordeste
+Jaboatao dos Guararapes	Nordeste
+Cabo de Santo Agostino	Nordeste
+Buique	Nordeste
+Ipojuca	Nordeste
+Sertania	Nordeste
+Custodia	Nordeste
+Carpina	Nordeste
+Bom Conselho	Nordeste
+Timbauba	Nordeste
+# ── Bahia municipalities (Nordeste) ─────────────────────────────────────────
+Feira de Santana	Nordeste
+Coracao de Maria	Nordeste
+Itabuna	Nordeste
+Ilheus	Nordeste
+Salvador	Nordeste
+Vitoria da Conquista	Nordeste
+VitoriaDaConquista	Nordeste
+# ── Rio Grande do Sul municipalities (Sul) ───────────────────────────────────
+Porto Alegre RS	Sul
+Porto Alegre	Sul
+# ── Region-level names stored as division (common in Pathoplexus) ────────────
+North east	Nordeste
+Northern	Norte
+Northeastern	Nordeste
+North	Norte
+Central west	Centro-Oeste
+# ── Bahia municipalities (additional) ───────────────────────────────────────
+Barreiras	Nordeste
+Irece	Nordeste
+Juazeiro	Nordeste
+Mundo Novo	Nordeste
+Presidente Dutra	Nordeste
+Santa Maria da Boa Vista	Nordeste
+# ── Minas Gerais municipalities (additional) ─────────────────────────────────
+Uberaba	Sudeste
+Ituiutaba	Sudeste
+Uberlandia	Sudeste
+Capinopolis	Sudeste
+Ribeirao das Neves	Sudeste
+Patrocinio	Sudeste
+Unai	Sudeste
+Prata	Sudeste
+Betim	Sudeste
+Passos	Sudeste
+Natalandia	Sudeste
+Buritis	Sudeste
+Januaria	Sudeste
+Ipiacu	Sudeste
+Jaboticatubas	Sudeste
+Patos de Minas	Sudeste
+Arinos	Sudeste
+Campos Gerais	Sudeste
+Araguari	Sudeste
+Contagem	Sudeste
+Vassouras	Sudeste
+# ── Mato Grosso do Sul municipalities (Centro-Oeste) ────────────────────────
+Campo Grande	Centro-Oeste
+Nioaque	Centro-Oeste
+Corumba	Centro-Oeste
+Chapadao Do Sul	Centro-Oeste
+Dois Irmaos do Buriti	Centro-Oeste
+Maracaju	Centro-Oeste
+Agua Clara	Centro-Oeste
+Ivinhema	Centro-Oeste
+Itaquirai	Centro-Oeste
+Camapua	Centro-Oeste
+Jaraguari	Centro-Oeste
+Aparecida do Taboado	Centro-Oeste
+Douradina	Centro-Oeste
+Pedro Gomes	Centro-Oeste
+# ── Mato Grosso municipalities (Centro-Oeste) ───────────────────────────────
+Cuiaba	Centro-Oeste
+Nova Xavantina	Centro-Oeste
+# ── Goiás municipalities (additional) ───────────────────────────────────────
+Turvania	Centro-Oeste
+Israelandia	Centro-Oeste
+Firminopolis	Centro-Oeste
+Goiatuba	Centro-Oeste
+Parauna	Centro-Oeste
+Luziania	Centro-Oeste
+Sao Luis de Montes Belos	Centro-Oeste
+Anapolis	Centro-Oeste
+Goianira	Centro-Oeste
+Valparaiso de Goias	Centro-Oeste
+# ── Tocantins additional variants ────────────────────────────────────────────
+Tocantins state (Bandeirantes do Tocantins)	Norte
+Tocantins state (Colinas do Tocantins)	Norte
+# ── "City (State)" format (Pathoplexus denv3 pattern) ────────────────────────
+Ribeirao Preto (Sao Paulo)	Sudeste
+Boa Vista (Roraima)	Norte
+Braganca (Para)	Norte
+Marituba (Para)	Norte
+Sao Luis (Maranhao)	Nordeste
+Porto Velho (Rondonia)	Norte
+Cuiaba (Mato Grosso)	Centro-Oeste
+# ── State abbreviation formats ───────────────────────────────────────────────
+AM-Manaus	Norte

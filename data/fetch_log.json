@@ -1,0 +1,536 @@
+{
+ "dataVersion": "1796204001",
+ "cutoff": "2026-12-04",
+ "queries": [
+  {
+   "label": "world|2001",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2001-01-01&sampleCollectionDateRangeUpperTo=2001-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d8184471-613a-46f8-b23a-d7a36642312e",
+   "groups": 62,
+   "records": 759,
+   "at": "2026-12-04T17:04:06-03:00"
+  },
+  {
+   "label": "brazil|2001",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2001-01-01&sampleCollectionDateRangeUpperTo=2001-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "f05d4a0a-9fdf-4ceb-8e47-4c8ecc8a319a",
+   "groups": 13,
+   "records": 21,
+   "at": "2026-12-04T17:04:07-03:00"
+  },
+  {
+   "label": "world|2002",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2002-01-01&sampleCollectionDateRangeUpperTo=2002-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d4d3681e-7667-4f59-8d3f-e557b98caee3",
+   "groups": 65,
+   "records": 472,
+   "at": "2026-12-04T17:04:08-03:00"
+  },
+  {
+   "label": "brazil|2002",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2002-01-01&sampleCollectionDateRangeUpperTo=2002-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "24ddef17-66eb-4dec-a092-6d2c5c0efed2",
+   "groups": 16,
+   "records": 26,
+   "at": "2026-12-04T17:04:09-03:00"
+  },
+  {
+   "label": "world|2003",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2003-01-01&sampleCollectionDateRangeUpperTo=2003-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "883efa27-5674-49ae-8a6e-db20a3e4f5b0",
+   "groups": 61,
+   "records": 499,
+   "at": "2026-12-04T17:04:10-03:00"
+  },
+  {
+   "label": "brazil|2003",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2003-01-01&sampleCollectionDateRangeUpperTo=2003-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d686a4cf-1273-40d3-b05f-74effb246699",
+   "groups": 13,
+   "records": 23,
+   "at": "2026-12-04T17:04:11-03:00"
+  },
+  {
+   "label": "world|2004",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2004-01-01&sampleCollectionDateRangeUpperTo=2004-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "acfdc4ae-74e0-4946-98a5-e6c988e48c00",
+   "groups": 69,
+   "records": 488,
+   "at": "2026-12-04T17:04:12-03:00"
+  },
+  {
+   "label": "brazil|2004",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2004-01-01&sampleCollectionDateRangeUpperTo=2004-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "cc28c077-4278-49d1-a253-5c2c2220f371",
+   "groups": 8,
+   "records": 11,
+   "at": "2026-12-04T17:04:13-03:00"
+  },
+  {
+   "label": "world|2005",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2005-01-01&sampleCollectionDateRangeUpperTo=2005-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ec7ac829-5e8c-42df-b277-38483f56c083",
+   "groups": 72,
+   "records": 721,
+   "at": "2026-12-04T17:04:14-03:00"
+  },
+  {
+   "label": "brazil|2005",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2005-01-01&sampleCollectionDateRangeUpperTo=2005-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "3a6992fd-932e-4b99-819f-f6ef715fbe5e",
+   "groups": 6,
+   "records": 13,
+   "at": "2026-12-04T17:04:15-03:00"
+  },
+  {
+   "label": "world|2006",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2006-01-01&sampleCollectionDateRangeUpperTo=2006-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "09452d1c-a51c-4eb7-a224-c29b5a1cdd30",
+   "groups": 80,
+   "records": 1272,
+   "at": "2026-12-04T17:04:16-03:00"
+  },
+  {
+   "label": "brazil|2006",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2006-01-01&sampleCollectionDateRangeUpperTo=2006-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "331e1583-d170-4672-8e93-3800cf9db0df",
+   "groups": 11,
+   "records": 62,
+   "at": "2026-12-04T17:04:17-03:00"
+  },
+  {
+   "label": "world|2007",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2007-01-01&sampleCollectionDateRangeUpperTo=2007-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d9063158-0a91-4116-89a7-d41f10facea6",
+   "groups": 89,
+   "records": 1356,
+   "at": "2026-12-04T17:04:18-03:00"
+  },
+  {
+   "label": "brazil|2007",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2007-01-01&sampleCollectionDateRangeUpperTo=2007-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d546c983-7716-4225-a8c0-4bd29cea02e7",
+   "groups": 12,
+   "records": 46,
+   "at": "2026-12-04T17:04:19-03:00"
+  },
+  {
+   "label": "world|2008",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2008-01-01&sampleCollectionDateRangeUpperTo=2008-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "c2f0855b-3582-4133-b5ae-8e4e57fbf94e",
+   "groups": 101,
+   "records": 1332,
+   "at": "2026-12-04T17:04:20-03:00"
+  },
+  {
+   "label": "brazil|2008",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2008-01-01&sampleCollectionDateRangeUpperTo=2008-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "e2f506e2-5b3d-4577-8081-84757d1c1b1f",
+   "groups": 12,
+   "records": 53,
+   "at": "2026-12-04T17:04:21-03:00"
+  },
+  {
+   "label": "world|2009",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2009-01-01&sampleCollectionDateRangeUpperTo=2009-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "e9aa22c1-cb61-4982-a3ca-6f2bef9157c8",
+   "groups": 97,
+   "records": 1035,
+   "at": "2026-12-04T17:04:22-03:00"
+  },
+  {
+   "label": "brazil|2009",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2009-01-01&sampleCollectionDateRangeUpperTo=2009-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "37fff486-0641-431a-97a0-9be5b6a74db6",
+   "groups": 7,
+   "records": 37,
+   "at": "2026-12-04T17:04:23-03:00"
+  },
+  {
+   "label": "world|2010",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2010-01-01&sampleCollectionDateRangeUpperTo=2010-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "96aa6129-7b1e-4f08-990f-d9f3a7e5aa9a",
+   "groups": 117,
+   "records": 1501,
+   "at": "2026-12-04T17:04:24-03:00"
+  },
+  {
+   "label": "brazil|2010",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2010-01-01&sampleCollectionDateRangeUpperTo=2010-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ca62301d-a098-494a-a39f-5be329d56a8e",
+   "groups": 18,
+   "records": 105,
+   "at": "2026-12-04T17:04:25-03:00"
+  },
+  {
+   "label": "world|2011",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2011-01-01&sampleCollectionDateRangeUpperTo=2011-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "df960e2a-5761-48ac-aadd-93d0608740f7",
+   "groups": 91,
+   "records": 1343,
+   "at": "2026-12-04T17:04:27-03:00"
+  },
+  {
+   "label": "brazil|2011",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2011-01-01&sampleCollectionDateRangeUpperTo=2011-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "43b853f3-32b1-4688-99c3-004894f217da",
+   "groups": 11,
+   "records": 61,
+   "at": "2026-12-04T17:04:28-03:00"
+  },
+  {
+   "label": "world|2012",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2012-01-01&sampleCollectionDateRangeUpperTo=2012-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "853f88ff-4136-4fc5-ab80-1aaaac82a959",
+   "groups": 108,
+   "records": 1894,
+   "at": "2026-12-04T17:04:29-03:00"
+  },
+  {
+   "label": "brazil|2012",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2012-01-01&sampleCollectionDateRangeUpperTo=2012-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "4d840b2b-9542-4477-b178-d96771d8f529",
+   "groups": 12,
+   "records": 131,
+   "at": "2026-12-04T17:04:30-03:00"
+  },
+  {
+   "label": "world|2013",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2013-01-01&sampleCollectionDateRangeUpperTo=2013-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "b604775b-9fd0-4c9a-986f-a5b6edf561e3",
+   "groups": 121,
+   "records": 3516,
+   "at": "2026-12-04T17:04:31-03:00"
+  },
+  {
+   "label": "brazil|2013",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2013-01-01&sampleCollectionDateRangeUpperTo=2013-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "82c9b902-9d09-46fd-aeaf-76f172cc7148",
+   "groups": 10,
+   "records": 481,
+   "at": "2026-12-04T17:04:32-03:00"
+  },
+  {
+   "label": "world|2014",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2014-01-01&sampleCollectionDateRangeUpperTo=2014-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "31061ab9-e132-4b7c-88ff-f60b47430f9a",
+   "groups": 124,
+   "records": 2661,
+   "at": "2026-12-04T17:04:33-03:00"
+  },
+  {
+   "label": "brazil|2014",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2014-01-01&sampleCollectionDateRangeUpperTo=2014-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "7637a32c-9433-4017-a2a7-272499bbcc00",
+   "groups": 8,
+   "records": 33,
+   "at": "2026-12-04T17:04:34-03:00"
+  },
+  {
+   "label": "world|2015",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2015-01-01&sampleCollectionDateRangeUpperTo=2015-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "3905cdd4-939b-4026-abc4-f42859b71d92",
+   "groups": 111,
+   "records": 2555,
+   "at": "2026-12-04T17:04:35-03:00"
+  },
+  {
+   "label": "brazil|2015",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2015-01-01&sampleCollectionDateRangeUpperTo=2015-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ef534236-564c-42d8-af26-2bada53cad88",
+   "groups": 10,
+   "records": 73,
+   "at": "2026-12-04T17:04:36-03:00"
+  },
+  {
+   "label": "world|2016",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2016-01-01&sampleCollectionDateRangeUpperTo=2016-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "9f5733f9-0997-4cb4-8317-b5d71f600005",
+   "groups": 130,
+   "records": 2327,
+   "at": "2026-12-04T17:04:38-03:00"
+  },
+  {
+   "label": "brazil|2016",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2016-01-01&sampleCollectionDateRangeUpperTo=2016-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "664e2950-cef9-4424-8045-37a74e7575eb",
+   "groups": 18,
+   "records": 69,
+   "at": "2026-12-04T17:04:39-03:00"
+  },
+  {
+   "label": "world|2017",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2017-01-01&sampleCollectionDateRangeUpperTo=2017-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "7288df4f-7c6c-4875-86c1-e5fd6c5bf96e",
+   "groups": 100,
+   "records": 3292,
+   "at": "2026-12-04T17:04:40-03:00"
+  },
+  {
+   "label": "brazil|2017",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2017-01-01&sampleCollectionDateRangeUpperTo=2017-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "675796d0-475f-425c-b755-9bef34b202a5",
+   "groups": 22,
+   "records": 35,
+   "at": "2026-12-04T17:04:41-03:00"
+  },
+  {
+   "label": "world|2018",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2018-01-01&sampleCollectionDateRangeUpperTo=2018-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "32ce8cb4-7b9f-4763-802e-bf2ae2678ae8",
+   "groups": 88,
+   "records": 2468,
+   "at": "2026-12-04T17:04:42-03:00"
+  },
+  {
+   "label": "brazil|2018",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2018-01-01&sampleCollectionDateRangeUpperTo=2018-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ca4ca5f8-b4a3-4161-9118-c0a58fb02ad0",
+   "groups": 17,
+   "records": 85,
+   "at": "2026-12-04T17:04:43-03:00"
+  },
+  {
+   "label": "world|2019",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2019-01-01&sampleCollectionDateRangeUpperTo=2019-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d16229ee-56c5-4fe4-a59a-0a022e94d2cc",
+   "groups": 127,
+   "records": 4683,
+   "at": "2026-12-04T17:04:44-03:00"
+  },
+  {
+   "label": "brazil|2019",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2019-01-01&sampleCollectionDateRangeUpperTo=2019-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ee9bca55-44d4-43be-96f8-feff357942f8",
+   "groups": 115,
+   "records": 405,
+   "at": "2026-12-04T17:04:45-03:00"
+  },
+  {
+   "label": "world|2020",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2020-01-01&sampleCollectionDateRangeUpperTo=2020-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "13f3204f-72e3-408f-b2a0-a6cf5bffca92",
+   "groups": 83,
+   "records": 1159,
+   "at": "2026-12-04T17:04:46-03:00"
+  },
+  {
+   "label": "brazil|2020",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2020-01-01&sampleCollectionDateRangeUpperTo=2020-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "ac7e6369-ec07-4030-bb63-027937b6f9c1",
+   "groups": 84,
+   "records": 227,
+   "at": "2026-12-04T17:04:47-03:00"
+  },
+  {
+   "label": "world|2021",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2021-01-01&sampleCollectionDateRangeUpperTo=2021-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "6bd9454c-9d82-40ab-9fdd-a51b59c0dd7c",
+   "groups": 57,
+   "records": 1261,
+   "at": "2026-12-04T17:04:48-03:00"
+  },
+  {
+   "label": "brazil|2021",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2021-01-01&sampleCollectionDateRangeUpperTo=2021-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d1530f3e-749f-48fc-90b5-9adbb5ea0079",
+   "groups": 188,
+   "records": 478,
+   "at": "2026-12-04T17:04:50-03:00"
+  },
+  {
+   "label": "world|2022",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2022-01-01&sampleCollectionDateRangeUpperTo=2022-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "7ec41d25-ff4d-4cae-aeea-02212481207f",
+   "groups": 84,
+   "records": 2925,
+   "at": "2026-12-04T17:04:51-03:00"
+  },
+  {
+   "label": "brazil|2022",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2022-01-01&sampleCollectionDateRangeUpperTo=2022-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "c0ccacde-a284-4bdf-bcd8-aa1cef64207d",
+   "groups": 328,
+   "records": 1401,
+   "at": "2026-12-04T17:04:52-03:00"
+  },
+  {
+   "label": "world|2023",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2023-01-01&sampleCollectionDateRangeUpperTo=2023-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d8aae308-fd5f-406b-ab06-192b3731b89f",
+   "groups": 111,
+   "records": 3091,
+   "at": "2026-12-04T17:04:53-03:00"
+  },
+  {
+   "label": "brazil|2023",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2023-01-01&sampleCollectionDateRangeUpperTo=2023-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "d01ee681-1989-4a59-89ad-1d70acb00f0a",
+   "groups": 246,
+   "records": 714,
+   "at": "2026-12-04T17:04:54-03:00"
+  },
+  {
+   "label": "world|2024",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2024-01-01&sampleCollectionDateRangeUpperTo=2024-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "3ad968a2-8d53-459a-ae29-db31ebbc54fb",
+   "groups": 101,
+   "records": 3618,
+   "at": "2026-12-04T17:04:55-03:00"
+  },
+  {
+   "label": "brazil|2024",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2024-01-01&sampleCollectionDateRangeUpperTo=2024-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "378a65eb-660f-4c2b-911d-d8adc59dbdb1",
+   "groups": 220,
+   "records": 1084,
+   "at": "2026-12-04T17:04:57-03:00"
+  },
+  {
+   "label": "world|2025",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2025-01-01&sampleCollectionDateRangeUpperTo=2025-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "b07c8530-60a2-416e-b122-f0317bdd7523",
+   "groups": 38,
+   "records": 271,
+   "at": "2026-12-04T17:04:58-03:00"
+  },
+  {
+   "label": "brazil|2025",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2025-01-01&sampleCollectionDateRangeUpperTo=2025-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "b8f6ce07-3dff-4dfc-856d-76d2afe8ffd4",
+   "groups": 2,
+   "records": 11,
+   "at": "2026-12-04T17:04:59-03:00"
+  },
+  {
+   "label": "world|2026",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocCountry%2Cserotype&sampleCollectionDateRangeLowerFrom=2026-01-01&sampleCollectionDateRangeUpperTo=2026-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "a3793014-848a-4b75-833e-011648fb6075",
+   "groups": 13,
+   "records": 43,
+   "at": "2026-12-04T17:05:00-03:00"
+  },
+  {
+   "label": "brazil|2026",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505&fields=geoLocAdmin1%2Cserotype&geoLocCountry=Brazil&sampleCollectionDateRangeLowerFrom=2026-01-01&sampleCollectionDateRangeUpperTo=2026-12-31",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "306b41ab-c86c-415a-8941-332fd22e9a61",
+   "groups": 0,
+   "records": 0,
+   "at": "2026-12-04T17:05:01-03:00"
+  },
+  {
+   "label": "archive|total",
+   "url": "https://lapis.pathoplexus.org/dengue/sample/aggregated?versionStatus=LATEST_VERSION&dataUseTerms=OPEN&lengthFrom=505",
+   "attempts": 1,
+   "dataVersion": "1796204001",
+   "requestId": "3866b379-aa48-4404-8bf8-4bbbbba18bea",
+   "groups": 1,
+   "records": 52367,
+   "at": "2026-12-04T17:05:02-03:00"
+  }
+ ]
+}
