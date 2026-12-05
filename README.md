@@ -5,7 +5,7 @@ circulating serotype. Fifty-nine is the smallest random sample that detects a li
 prevalence with 95% confidence; measured clustering in real sampling costs a factor of 1.57 at the
 median, which puts the floor at 93. Brazil is shown by macroregion and serotype.
 
-**Draft, version 0.4.** Map states revised on 9 October 2026; floor raised from 59 to 93 on 15 October 2026; sequence counts refreshed weekly from 4 December 2026. Methods, the derivation of the target and the
+**Draft, version 0.4.** Map states revised on 9 October 2026; sequence counts refreshed weekly from 4 December 2026. Methods, the derivation of the target and the
 full data are in: Bermann T, et al. *Open genomic surveillance of dengue virus against reported and
 modeled burden, worldwide, 2001–2026.* In preparation.
 
