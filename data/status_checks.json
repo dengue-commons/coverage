@@ -1,8 +1,8 @@
 {
  "pass": true,
- "cutoff": "2026-12-07",
- "dataVersion": "1796204001",
- "sequences": 46453,
+ "cutoff": "2026-12-15",
+ "dataVersion": "1797269087",
+ "sequences": 46464,
  "checks": [
   {
    "check": "schema: top-level keys",
@@ -27,7 +27,7 @@
   {
    "check": "archive size",
    "pass": true,
-   "detail": "46453 -> 46453 (1.000x)"
+   "detail": "46453 -> 46464 (1.000x)"
   },
   {
    "check": "no country loses sequences",
